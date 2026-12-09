@@ -217,7 +217,7 @@ function Footer() {
               <div className="font-semibold">© 2023 Copyright: OMMC™</div>
 
               <p className="  text-xs flex justify-left mt-2 mb-3 ">
-                Made by Kevin Liu for OMMC
+                <a href="https://www.kevinliu.studio">Kevin Liu</a>
               </p>
             </div>
           </div>
